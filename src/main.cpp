@@ -1,6 +1,6 @@
 #include <iostream>
-
+using namespace std;
 int main() {
-    std::cout << "MiniGPT-2 starting...\n";
+    cout << "RJ and Tshah GPT starting\n";
     return 0;
 }
